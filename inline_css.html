@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <!--
         Course Name: CIS133DA
@@ -12,9 +12,12 @@
     <meta name="description" content="Learn about CSS font families, color methods, and inline styling through examples of HTML elements.">
 </head>
 <body>
-    <header>
-        <h1>Applying Inline CSS</h1>
-        <p>Keep learning, because every new skill opens another door.</p>
+    <header style="text-align: center;">
+  <!-- If Arial is not available, the browser will try Helvetica. If neither is available, it will use the default sans-serif font. -->
+        <h1 style="color: #336699; font-size: 32px; font-family: Arial, Helvetica, sans-serif;">Applying Inline CSS</h1>
+  
+        <!-- The three types of font-weight values are keyword values (such as normal and bold), numeric values (100–900), and global values (such as inherit, initial, and unset). -->
+        <p style="font-weight: bold;">Keep learning, because every new skill opens another door.</p>
        <!--
     <nav>
     <a href="#">Placeholder Link</a>
@@ -22,12 +25,12 @@
         -->
     </header>
     <main>
-        <h2>Understanding Generic Font Families</h2>
-        <p>Generic font families group fonts based on their general appearance. Serif fonts have small decorative strokes at the ends of letters, while sans-serif fonts do not. Monospace fonts use the same amount of horizontal space for each character. Cursive fonts have a handwritten appearance, and fantasy fonts have decorative designs.</p>
-         <h2>Different Ways to Specify Colors in CSS</h2>
-      <p>Colors on a web page can be specified in several ways using CSS. Color names use predefined names such as red, blue, or green. Hexadecimal values use a six-digit combination of numbers and letters beginning with a hash symbol. RGB values define colors by combining red, green, and blue amounts. These methods allow web developers to choose and control the colors displayed on a page.</p>
+        <h2 style="color: blue;">Understanding Generic Font Families</h2>
+        <p style="font: 1.2em Arial, Helvetica, sans-serif;">Generic font families group fonts based on their general appearance. Serif fonts have small decorative strokes at the ends of letters, while sans-serif fonts do not. Monospace fonts use the same amount of horizontal space for each character. Cursive fonts have a handwritten appearance, and fantasy fonts have decorative designs.</p>
+         <h2 style="color: rgb(153, 51, 102);">Different Ways to Specify Colors in CSS</h2>
+      <p style="font: italic 18px 'Courier New', Courier, monospace;">Colors on a web page can be specified in several ways using CSS. Color names use predefined names such as red, blue, or green. Hexadecimal values use a six-digit combination of numbers and letters beginning with a hash symbol. RGB values define colors by combining red, green, and blue amounts. These methods allow web developers to choose and control the colors displayed on a page.</p>
         </main>
-    <footer>
+    <footer style="text-align: right;">
         <p><small>Copyright by Mila Slivovska &copy; 2026</small></p>
     </footer>
 </body>
